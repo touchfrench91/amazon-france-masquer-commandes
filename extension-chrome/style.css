@@ -1,0 +1,69 @@
+.amz-hide-btn {
+  margin-left: 10px;
+  padding: 4px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.amz-hidden-order {
+  display: none !important;
+}
+
+#amz-hidden-panel {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 280px;
+  max-height: 300px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+.amz-panel-title {
+  padding: 8px 12px;
+  font-weight: bold;
+  border-bottom: 1px solid #eee;
+  background: #f5f5f5;
+}
+
+.amz-panel-list {
+  padding: 4px;
+}
+
+.amz-panel-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.amz-unhide-btn {
+  padding: 3px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.amz-hide-btn {
+  margin-left: 10px;
+  padding: 4px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+.order-card:not(.amz-checked) {
+  visibility: hidden !important;
+}
+
+.order-card.amz-checked {
+  visibility: visible !important;
+}
